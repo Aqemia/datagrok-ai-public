@@ -41,7 +41,7 @@
     "molstar": "^2.4.1",
     "react-select": "3.2.0",
     "rxjs": "^6.5.5",
-    "uuid": "^9.0.1",
+    "uuid": "^14.0.0",
     "wu": "^2.1.0",
     "@datagrok-libraries/test": "^1.1.0"
   },
