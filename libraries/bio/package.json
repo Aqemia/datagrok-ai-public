@@ -24,7 +24,7 @@
     "lru-cache": "^10.4.3",
     "mjolnir.js": "^2.7.0",
     "rxjs": "^6.5.5",
-    "uuid": "^9.0.1",
+    "uuid": "^14.0.0",
     "wu": "^2.1.0"
   },
   "devDependencies": {
