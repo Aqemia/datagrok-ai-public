@@ -24,7 +24,7 @@
     "lodash.clonedeepwith": "^4.5.0",
     "lodash.isequal": "^4.5.0",
     "rxjs": "^6.6.7",
-    "uuid": "^10.0.0",
+    "uuid": "^14.0.0",
     "wu": "^2.1.0"
   },
   "devDependencies": {
